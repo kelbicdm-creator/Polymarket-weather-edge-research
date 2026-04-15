@@ -1,0 +1,33 @@
+# Data files
+*.csv
+*.parquet
+*.jsonl
+*.log
+
+# Cache & state
+markets_raw_cache*.jsonl
+weather_cache_v6.jsonl
+inventory_v6_state.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Secrets (never commit)
+.env
+*.key
+credentials.json
+config.local.py
+
+# Allow sample data
+!data_samples/*.csv

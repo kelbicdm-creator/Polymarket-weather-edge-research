@@ -1,0 +1,11 @@
+question,city,kind,endDate,tmax_c,tmin_c,implied_prob,market_t24h,edge,outcome,side,pnl,volume
+Will the highest temperature in Seoul be 13C on April 6?,Seoul,BUCKET,2026-04-06,14.7,6.2,0.07,0.26,-0.190,0.0,NO,0.720,262579
+Will the highest temperature in London be 17C on April 7?,London,BUCKET,2026-04-07,14.9,7.1,0.18,0.34,-0.160,0.0,NO,0.640,238634
+Will the highest temperature in Paris be 18C on April 6?,Paris,BUCKET,2026-04-06,16.6,8.4,0.23,0.41,-0.180,1.0,NO,-0.590,172751
+Will the highest temperature in Shanghai be 28C on April 9?,Shanghai,BUCKET,2026-04-09,28.1,18.3,0.22,0.34,-0.120,0.0,NO,0.640,162819
+Will the highest temperature in NYC be between 82-83F on April 14?,NYC,RANGE,2026-04-14,28.5,18.8,0.15,0.13,0.020,0.0,YES,-0.150,143150
+Will the highest temperature in NYC be 67F or below on April 5?,NYC,LT,2026-04-05,21.4,11.2,0.01,0.08,-0.070,0.0,NO,0.900,133160
+Will the highest temperature in Tokyo be 21C on March 29?,Tokyo,BUCKET,2026-03-29,21.2,13.5,0.23,0.44,-0.210,1.0,NO,-0.580,135204
+Will the highest temperature in Seoul be 19C or higher on April 3?,Seoul,GT,2026-04-03,20.8,11.4,0.90,0.71,0.190,1.0,YES,0.270,131994
+Will the highest temperature in Chicago be between 42-43F on April 12?,Chicago,RANGE,2026-04-12,12.4,3.1,0.34,0.19,0.150,0.0,YES,-0.210,109756
+Will the highest temperature in Austin be 84F or higher on April 13?,Austin,GT,2026-04-13,27.8,16.2,0.93,0.87,0.060,1.0,YES,0.110,109617
